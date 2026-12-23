@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+next-env.d.ts
+
+# local data (dev store, session secret)
+/.data
+
+# env
+.env
+.env.local
+.env.*.local
+
+# misc
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+
+# course video source files (13GB, too large for GitHub)
+/Videos
