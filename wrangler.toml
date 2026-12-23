@@ -1,0 +1,13 @@
+# Cloudflare Pages — plus-one-accountancy (Next.js 15)
+# Cloudflare account email: caelmontholdings@gmail.com
+#
+# Deploy options:
+#   A) Dashboard (recommended): connect this GitHub repo at
+#      https://dash.cloudflare.com → Pages → Create project → Connect Git
+#      Build command: npm run build   |   Build output: .next
+#   B) CLI: install wrangler, then
+#      npx wrangler login        # authenticate as caelmontholdings@gmail.com
+#      npx wrangler pages deploy .next --project-name plus-one-accountancy
+
+name = "plus-one-accountancy"
+compatibility_date = "2026-12-24"
